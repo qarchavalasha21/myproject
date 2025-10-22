@@ -1,0 +1,362 @@
+[
+  {
+    "id": 1,
+    "name": {
+      "en": "Borjomi Likani Health & Spa Centre",
+      "ka": "ბორჯომ - ლიკანის გამაჯანსაღებელ - სპა ცენტრი"
+    },
+    "location": {
+      "en": "Meskheti Street 16, Borzhomi, 1200, Georgia",
+      "ka": "ბორჯომი, საქართველო"
+    },
+    "price": 180,
+    "rating": 4.9,
+    "reviews": 1450,
+    "description": {
+      "en": "Discover the unique charm of Borjomi at our serene hotel, nestled amidst the stunning nature of the Borjomi-Kharagauli National Park. Famous for its healing mineral waters and pristine air, our hotel offers a perfect blend of natural tranquility and contemporary comfort. Enjoy walks in the historic Borjomi Central Park, taste the renowned mineral water directly from the spring, and explore cultural landmarks like the Romanov Palace and the Green Monastery. Experience relaxation and wellness in the heart of Georgia's celebrated spa resort.",
+      "ka": "აღმოაჩინეთ ბორჯომის უნიკალური ხიბლი ჩვენს მყუდრო სასტუმროში, რომელიც ბორჯომ-ხარაგაულის ეროვნული პარკის განსაცვიფრებელ ბუნებაშია ჩაფლული. ცნობილი თავისი სამკურნალო მინერალური წყლებითა და სუფთა ჰაერით, ჩვენი სასტუმრო ბუნებრივ სიმშვიდესა და თანამედროვე კომფორტს იდეალურად აერთიანებს. დატკბით სეირნობით ისტორიულ ბორჯომის ცენტრალურ პარკში, დააგემოვნეთ ცნობილი მინერალური წყალი პირდაპირ წყაროდან და მოინახულეთ კულტურული ძეგლები, როგორებიცაა რომანოვების სასახლე და მწვანე მონასტერი. განიცადეთ სრული რელაქსაცია და გამაჯანსაღებელი დასვენება საქართველოს განთქმული კურორტის გულში."
+    },
+    "images": [
+      "https://images.getaroom-cdn.com/image/upload/s--QWLfKXHo--/c_limit,e_improve,fl_lossy.immutable_cache,h_940,q_auto:good,w_940/v1748176631/aef228578528d1e1dbf9777c8eca43e023140b42?_a=BACAEuDL&atc=e7cd1cfa",
+      "https://images.getaroom-cdn.com/image/upload/s--H5giALgu--/c_limit,e_improve,fl_lossy.immutable_cache,h_940,q_auto:good,w_940/v1709253561/9dd3d54ac95b99c7e45d2a395be71abb5713668c?_a=BACAEuDL&atc=e7cd1cfa",
+      "https://images.getaroom-cdn.com/image/upload/s--guGEsqK8--/c_limit,e_improve,fl_lossy.immutable_cache,h_940,q_auto:good,w_940/v1732700699/851561d73107a87479e379a7e81952b4da30293a?_a=BACAEuDL&atc=e7cd1cfa",
+      "https://images.getaroom-cdn.com/image/upload/s--WgcPT0TT--/c_limit,e_improve,fl_lossy.immutable_cache,h_940,q_auto:good,w_940/v1709253562/cb41da2f0b80aef047dfaa1c6d731390509e2e9f?_a=BACAEuDL&atc=e7cd1cfa"
+    ],
+    "amenities": ["WiFi", "Restaurant", "Spa", "Rooftop Bar", "Concierge", "Wine Cellar"],
+    "rooms": [
+      { "type": { "en": "Standard Room", "ka": "სტანდარტული ნომერი" }, "price": 180 },
+      { "type": { "en": "Deluxe Suite", "ka": "დელუქს ლუქსი" }, "price": 320 },
+      { "type": { "en": "Presidential Suite", "ka": "საპრეზიდენტო ლუქსი" }, "price": 550 }
+    ]
+  },
+  {
+    "id": 2,
+    "name": {
+      "en": "Abastumani Residence",
+      "ka": "აბასთუმანი რეზიდენსი"
+    },
+    "location": {
+      "en": "Abastumani, Georgia",
+      "ka": "აბასთუმანი, საქართველო"
+    },
+    "price": 220,
+    "rating": 4.8,
+    "reviews": 1280,
+    "description": {
+      "en": "Discover the pearl of Georgia's mountain resorts in Abastumani, a place with a unique microclimate. Enjoy the restorative power of pine forests and healing air, known for its therapeutic qualities for respiratory conditions. Our residence blends the charm of a historical resort with modern comfort, perfectly integrated into the natural environment. Unwind and rejuvenate in the natural thermal waters of the local Sulphur Baths (Gogirdis Abanoebi), renowned for their medicinal effects for centuries. Visit the Astrophysical Observatory and marvel at the star-studded sky. It is the ideal destination for those seeking complete relaxation, health restoration, and mountain adventures in nature.",
+      "ka": "აღმოაჩინეთ საქართველოს მთის კურორტების მარგალიტი, უნიკალური მიკროკლიმატის მქონე აბასთუმანში. ისიამოვნეთ ფიჭვის ტყეებისა და სამკურნალო ჰაერის გამაჯანსაღებელი ძალით, რომელიც ცნობილია რესპირატორული დაავადებების სამკურნალო თვისებებით. ჩვენი რეზიდენცია აერთიანებს ისტორიული კურორტის ხიბლსა და თანამედროვე კომფორტს, იდეალურად ერწყმის ბუნებრივ გარემოს. განიტვირთეთ და აღიდგინეთ ძალები ადგილობრივი გოგირდის აბანოების ბუნებრივ თერმულ წყლებში, რომლებიც საუკუნეების მანძილზე ცნობილია სამკურნალო ეფექტით. ეწვიეთ ასტროფიზიკურ ობსერვატორიას და დატკბით ვარსკვლავებით მოჭედილი ცით. იდეალური ადგილია სრული რელაქსაციის, ჯანმრთელობის აღდგენისა და ბუნებაში თავგადასავლების მოყვარულთათვის."
+    },
+    "images": [
+      "https://cf.bstatic.com/xdata/images/hotel/max1024x768/593500792.jpg?k=17a205ad20a8a33cdcdb5788aa1dc7c2b6bcfdb8068e575083685ee1ed87eeea&o=",
+      "https://cf.bstatic.com/xdata/images/hotel/max1024x768/751823160.jpg?k=f1ea9687458ddf8a7d0e4a01405a6d3f41ade164c1d8a2b64373adcd585c5ea8&o=",
+      "https://cf.bstatic.com/xdata/images/hotel/max500/593502770.jpg?k=75cebcf0be5190a9881a61be3e222ed6ee0baeff62499448fb0072f4f66bad2b&o=",
+      "https://cf.bstatic.com/xdata/images/hotel/max500/593500449.jpg?k=999179ea3383c5f59d9033da4962ced0f88b070ac1c545bba56869545592096b&o="
+    ],
+    "amenities": ["Sulphur Baths Access", "WiFi", "Pool", "Spa", "Restaurant", "Pine Forest Trails", "Observatory Transfer/Tour"],
+    "rooms": [
+    { "type": { "en": "Standard Room (Forest View)", "ka": "სტანდარტული ნომერი (ტყის ხედით)" }, "price": 150 },
+    { "type": { "en": "Balcony Suite (Mountain View)", "ka": "ლუქსი აივნით (მთის ხედით)" }, "price": 280 },
+    { "type": { "en": "Wooden Cottage", "ka": "ხის კოტეჯი" }, "price": 420 }
+  ]
+  },
+  {
+    "id": 3,
+    "name": {
+      "en": "Mestia Mountain Lodge",
+      "ka": "მესტიის მთის სასტუმრო"
+    },
+    "location": {
+      "en": "Mestia, Georgia",
+      "ka": "მესტია, საქართველო"
+    },
+    "price": 150,
+    "rating": 4.9,
+    "reviews": 890,
+    "description": {
+      "en": "Nestled in the heart of Svaneti, our mountain lodge offers breathtaking views of the Caucasus Mountains. Experience authentic Svan culture, explore medieval towers, and enjoy skiing in winter or hiking in summer. Our traditional stone building combines rustic charm with modern comfort, featuring a cozy fireplace and local cuisine.",
+      "ka": "სვანეთის გულში მდებარე, ჩვენი მთის სასტუმრო გთავაზობთ კავკასიონის მთების მომაჯადოებელ ხედებს. განიცადეთ ავთენტური სვანური კულტურა, მოინახულეთ შუა საუკუნეების კოშკები და დატკბით სათხილამურო სპორტით ზამთარში ან ლაშქრობით ზაფხულში. ჩვენი ტრადიციული ქვის შენობა აერთიანებს სასოფლო ხიბლს თანამედროვე კომფორტთან."
+    },
+    "images": [
+      "https://cdn.georgiantravelguide.com/storage/files/mestia-inn-25.jpg",
+      "https://cdn.georgiantravelguide.com/storage/files/mestia-inn-13.jpg",
+      "https://cdn.georgiantravelguide.com/storage/files/mestia-inn-15.jpg",
+      "https://cdn.georgiantravelguide.com/storage/files/mestia-inn-5.jpg"
+    ],
+    "amenities": ["WiFi", "Fireplace", "Restaurant", "Ski Access", "Hiking Trails", "Georgian Wine"],
+    "rooms": [
+      { "type": { "en": "Mountain View Room", "ka": "მთის ხედის ნომერი" }, "price": 150 },
+      { "type": { "en": "Svan Tower Suite", "ka": "სვანური კოშკის ლუქსი" }, "price": 280 },
+      { "type": { "en": "Alpine Chalet", "ka": "ალპური შალე" }, "price": 450 }
+    ]
+  },
+  {
+    "id": 4,
+    "name": {
+      "en": "Borjomi Spa Hotel",
+      "ka": "ბორჯომის სპა სასტუმრო"
+    },
+    "location": {
+      "en": "Borjomi, Georgia",
+      "ka": "ბორჯომი, საქართველო"
+    },
+    "price": 140,
+    "rating": 4.7,
+    "reviews": 1050,
+    "description": {
+      "en": "Borjomi is a resort where the season has no meaning, because it is always especially attractive and wonderful, but this beauty is made special by the Landhaus cottages, which in a short period of time have managed to captivate vacationers and provide them with maximum comfort. For those who love to get away from the noise of the city, wander in nature, swim in the river and relax in the fresh air - Landhaus invites you, promises and helps you relieve fatigue, feel the harmony of nature and get rid of stress.",
+      "ka": "ბორჯომი ეს ის კურორტია, სადაც სეზონს არ აქვს მნისვნელობა, რადგან ის ყოველთვის განსაკუთრებულად მიმზიდველი და საუცხოოა, მაგრამ ამ სილამაზეს განსაკუთრებულს ხდის ლანდჰაუსის კოტეჯები, რომელმაც მცირე პერიოდში მოასწრო დამსვენებლების მოხიბვლა და მათთვის მაქსიმალური კომფორტის უზრუნველყოფა. ვისაც უყვარს ქალაქის ხმაურისგან მოწყვეტა, ბუნებაში ხეტიალი, მდინარეში ბანაობა და სუფთა ჰაერზე დასვენება - ლანდჰაუსი გიწვევთ, გპირდებათ და გეხმარებათ მოიხსნათ დაღლილობა, შეიგრძნოთ ბუნების ჰარმონიულობა და განთავისუფლდეთ სტრესისგან."
+    },
+    "images": [
+      "https://cdn.georgiantravelguide.com/storage/files/landhaus.jpg",
+      "https://cdn.georgiantravelguide.com/storage/files/landhaus-1.jpg",
+      "https://cdn.georgiantravelguide.com/storage/files/landhaus-4.jpg",
+      "https://cdn.georgiantravelguide.com/storage/files/landhaus-5.jpg"
+    ],
+    "amenities": ["WiFi", "Spa", "Mineral Baths", "Restaurant", "Park Access", "Wellness Center"],
+    "rooms": [
+      { "type": { "en": "Standard Room", "ka": "სტანდარტული ნომერი" }, "price": 140 },
+      { "type": { "en": "Spa Suite", "ka": "სპა ლუქსი" }, "price": 240 },
+      { "type": { "en": "Wellness Villa", "ka": "ველნეს ვილა" }, "price": 400 }
+    ]
+  },
+  {
+    "id": 5,
+    "name": {
+      "en": "Gelati Residence",
+      "ka": "გელათი რეზიდენსი"
+    },
+    "location": {
+      "en": "Kutaisi, Georgia",
+      "ka": "ქუთაისი, საქართველო"
+    },
+    "price": 120,
+    "rating": 4.6,
+    "reviews": 820,
+    "description": {
+      "en": "Step into history at our charming inn in Georgia's ancient capital. Located near the UNESCO World Heritage site of Bagrati Cathedral and Gelati Monastery, explore centuries of Georgian culture. Our boutique hotel features traditional Imeretian hospitality, local wine tastings, and easy access to Prometheus Cave and Okatse Canyon.",
+      "ka": "შეაბიჯეთ ისტორიაში ჩვენს მომხიბვლელ სასტუმროში საქართველოს უძველეს დედაქალაქში. იუნესკოს მსოფლიო მემკვიდრეობის ბაგრატის ტაძრისა და გელათის მონასტრის მახლობლად, შეისწავლეთ საუკუნეების ქართული კულტურა. ჩვენს სასტუმროს აქვს ტრადიციული იმერული სტუმართმოყვარეობა, ადგილობრივი ღვინის დეგუსტაცია და მარტივი წვდომა პრომეთეს მღვიმესა და ოკაცის კანიონზე."
+    },
+    "images": [
+      "https://cdn.georgiantravelguide.com/storage/files/gelati-rezidensi-3.jpg",
+      "https://cdn.georgiantravelguide.com/storage/files/gelati-rezidensi-7.jpg",
+      "https://cdn.georgiantravelguide.com/storage/files/gelati-rezidensi-13.jpg",
+      "https://cdn.georgiantravelguide.com/storage/files/gelati-rezidensi-11.jpg"
+    ],
+    "amenities": ["WiFi", "Restaurant", "Wine Cellar", "Historic Tours", "Garden", "Library"],
+    "rooms": [
+      { "type": { "en": "Heritage Room", "ka": "ისტორიული ნომერი" }, "price": 120 },
+      { "type": { "en": "Imeretian Suite", "ka": "იმერული ლუქსი" }, "price": 200 },
+      { "type": { "en": "Royal Chamber", "ka": "სამეფო პალატა" }, "price": 350 }
+    ]
+  },
+  {
+    "id": 6,
+    "name": {
+      "en": "Signagi Wine Hotel",
+      "ka": "სიღნაღის ღვინის სასტუმრო"
+    },
+    "location": {
+      "en": "Signagi, Georgia",
+      "ka": "სიღნაღი, საქართველო"
+    },
+    "price": 160,
+    "rating": 4.8,
+    "reviews": 950,
+    "description": {
+      "en": "Discover the City of Love perched high in Kakheti wine region. Our boutique hotel offers panoramic views of the Alazani Valley and Caucasus Mountains. Experience traditional Georgian wine-making, visit ancient monasteries, and stroll through cobblestone streets. Every room features wine cellar access and vineyard views.",
+      "ka": "აღმოაჩინეთ სიყვარულის ქალაქი კახეთის მევენახეობის რეგიონის მაღლა. ჩვენი ბუტიკ სასტუმრო გთავაზობთ ალაზნის ველისა და კავკასიონის პანორამულ ხედებს. განიცადეთ ტრადიციული ქართული მეღვინეობა, მოინახულეთ უძველესი მონასტრები და იარეთ ქვაფენილ ქუჩებზე. ყველა ნომერს აქვს წვდომა ღვინის სარდაფზე და ვენახის ხედები."
+    },
+    "images": [
+      "https://cdn.georgiantravelguide.com/storage/files/sastumro-serodani.jpg",
+      "https://cdn.georgiantravelguide.com/storage/files/sastumro-serodani-1.jpg",
+      "https://cdn.georgiantravelguide.com/storage/files/sastumro-serodani-2.jpg",
+      "https://cdn.georgiantravelguide.com/storage/files/sastumro-serodani-4.jpg"
+    ],
+    "amenities": ["WiFi", "Wine Cellar", "Restaurant", "Vineyard Tours", "Terrace", "Georgian Cooking Classes"],
+    "rooms": [
+      { "type": { "en": "Valley View Room", "ka": "ველის ხედის ნომერი" }, "price": 160 },
+      { "type": { "en": "Wine Suite", "ka": "ღვინის ლუქსი" }, "price": 280 },
+      { "type": { "en": "Vineyard Villa", "ka": "ვენახის ვილა" }, "price": 480 }
+    ]
+  },
+  {
+    "id": 7,
+    "name": {
+      "en": "Telavi Garden Hotel",
+      "ka": "თელავის ბაღის სასტუმრო"
+    },
+    "location": {
+      "en": "Telavi, Georgia",
+      "ka": "თელავი, საქართველო"
+    },
+    "price": 130,
+    "rating": 4.6,
+    "reviews": 720,
+    "description": {
+      "en": "Experience the capital of Kakheti region surrounded by beautiful gardens and vineyards. Our family-run hotel offers authentic Georgian hospitality, home-cooked meals, and wine tastings. Explore nearby Tsinandali Estate, Gremi Fortress, and enjoy the peaceful atmosphere of Georgia's wine country.",
+      "ka": "განიცადეთ კახეთის რეგიონის დედაქალაქი მშვენიერი ბაღებითა და ვენახებით გარშემორტყმული. ჩვენი ოჯახური სასტუმრო გთავაზობთ ავთენტურ ქართულ სტუმართმოყვარეობას, სახლის კერძებს და ღვინის დეგუსტაციას. მოინახულეთ ახლომდებარე წინანდლის რეზიდენცია, გრემის ციხე და დატკბით საქართველოს საღვინე რეგიონის მშვიდი ატმოსფეროთ."
+    },
+    "images": [
+      "https://cdn.georgiantravelguide.com/storage/files/berkheva-glempingi-berkheva-glamping-7.jpg",
+      "https://cdn.georgiantravelguide.com/storage/files/berkheva-glempingi-berkheva-glamping-2.jpg",
+      "https://cdn.georgiantravelguide.com/storage/files/berkheva-glempingi-berkheva-glamping-4.jpg",
+      "https://cdn.georgiantravelguide.com/storage/files/berkheva-glempingi-berkheva-glamping-6.jpg"
+    ],
+    "amenities": ["WiFi", "Garden", "Restaurant", "Wine Tasting", "Bike Rentals", "Cooking Classes"],
+    "rooms": [
+      { "type": { "en": "Garden Room", "ka": "ბაღის ნომერი" }, "price": 130 },
+      { "type": { "en": "Family Suite", "ka": "საოჯახო ლუქსი" }, "price": 220 },
+      { "type": { "en": "Estate Villa", "ka": "მამული ვილა" }, "price": 380 }
+    ]
+  },
+  {
+    "id": 8,
+    "name": {
+      "en": "Bakhmaro Highland Resort",
+      "ka": "ბახმაროს მაღალმთიანი კურორტი"
+    },
+    "location": {
+      "en": "Bakhmaro, Georgia",
+      "ka": "ბახმარო, საქართველო"
+    },
+    "price": 110,
+    "rating": 4.5,
+    "reviews": 580,
+    "description": {
+      "en": "Escape to Georgia's highest resort village at 2000m altitude. Our cozy hotel offers pure mountain air, stunning alpine meadows, and panoramic views. Perfect for nature lovers seeking tranquility, hiking through pristine forests, and enjoying cool summers. Experience the unique microclimate and natural beauty of the Guria region.",
+      "ka": "გაექცით საქართველოს უმაღლეს საკურორტო სოფელში 2000მ სიმაღლეზე. ჩვენი კომფორტული სასტუმრო გთავაზობთ წმინდა მთის ჰავას, შთამბეჭდავ ალპურ ველებს და პანორამულ ხედებს. იდეალურია ბუნების მოყვარულებისთვის, რომლებიც ეძებენ სიმშვიდეს, ლაშქრობას ხელუხლებელ ტყეებში და გრილ ზაფხულს. განიცადეთ გურიის რეგيონის უნიკალური მიკროკლიმატი და ბუნებრივი სილამაზე."
+    },
+    "images": [
+      "https://cdn.georgiantravelguide.com/storage/files/dji-0532.jpg",
+      "https://cdn.georgiantravelguide.com/storage/files/bakhmaro-guria-bakhmaro-guria-2.jpg",
+      "https://cdn.georgiantravelguide.com/storage/files/bakhmaro-guria-bakhmaro-guria-1.jpg",
+      "https://cdn.georgiantravelguide.com/storage/files/dji-0495-1.jpg"
+    ],
+    "amenities": ["WiFi", "Restaurant", "Hiking Trails", "Mountain Views", "Fireplace", "Nature Tours"],
+    "rooms": [
+      { "type": { "en": "Alpine Room", "ka": "ალპური ნომერი" }, "price": 110 },
+      { "type": { "en": "Mountain Suite", "ka": "მთის ლუქსი" }, "price": 190 },
+      { "type": { "en": "Highland Cottage", "ka": "მაღალმთიანი კოტეჯი" }, "price": 320 }
+    ]
+  },
+  {
+    "id": 9,
+    "name": {
+      "en": "Akhaltsikhe Castle Hotel",
+      "ka": "ახალციხის ციხის სასტუმრო"
+    },
+    "location": {
+      "en": "Akhaltsikhe, Georgia",
+      "ka": "ახალციხე, საქართველო"
+    },
+    "price": 125,
+    "rating": 4.7,
+    "reviews": 680,
+    "description": {
+      "en": "Stay in the shadow of the magnificent Rabati Castle in Samtskhe-Javakheti region. Our hotel offers unique views of this renovated medieval fortress, easy access to Vardzia cave monastery, and proximity to the Turkish border. Experience the multicultural heritage of southern Georgia with its blend of Georgian, Armenian, and Turkish influences.",
+      "ka": "დარჩით ბრწყინვალე რაბათის ციხის ჩრდილში სამცხე-ჯავახეთის რეგიონში. ჩვენი სასტუმრო გთავაზობთ უნიკალურ ხედებს ამ რესტავრირებულ შუასაუკუნეების ციხე-სიმაგრეზე, მარტივ წვდომას ვარძიის გამოქვაბულ მონასტერზე და სიახლოვეს თურქეთის საზღვართან. განიცადეთ სამხრეთ საქართველოს მულტიკულტურული მემკვიდრეობა მისი ქართული, სომხური და თურქული გავლენების შერწყმით."
+    },
+    "images": [
+      "https://lh3.googleusercontent.com/p/AF1QipO-zE8mezmb__2Lx3GepjTMZC8D7zHPfJlyFhhj=s1360-w1360-h1020-rw",
+      "https://cdn.imedi.ge/new/imedinews/G/1804/26/81/44/cHuUOkAQCUmW3Qf94MRFxA/26733383_807456856127665_7829758768327571452_n.jpg",
+      "https://ginohotelrabath.ginohotels.com/upload/resize_cache/iblock/79c/1920_1920_1/wx1b2m9rrxo7h14x9pxynbe7vmjavb0o.jpg",
+      "https://ginohotelrabath.ginohotels.com/upload/iblock/c78/b5ke8bewkq4imegpbxocqo5st1hfm3om.png"
+    ],
+    "amenities": ["WiFi", "Restaurant", "Historic Tours", "Terrace", "Cultural Center", "Local Crafts"],
+    "rooms": [
+      { "type": { "en": "Castle View Room", "ka": "ციხის ხედის ნომერი" }, "price": 125 },
+      { "type": { "en": "Heritage Suite", "ka": "მემკვიდრეობის ლუქსი" }, "price": 210 },
+      { "type": { "en": "Tower Penthouse", "ka": "კოშკის პენტჰაუსი" }, "price": 370 }
+    ]
+  },
+  {
+    "id": 10,
+    "name": {
+      "en": "Vardzia Cave Resort",
+      "ka": "ვარძიის გამოქვაბულის კურორტი"
+    },
+    "location": {
+      "en": "Vardzia, Georgia",
+      "ka": "ვარძია, საქართველო"
+    },
+    "price": 135,
+    "rating": 4.8,
+    "reviews": 770,
+    "description": {
+      "en": "Experience the wonder of Georgia's legendary cave monastery up close. Our resort offers stunning views of the 12th-century rock-hewn complex, guided tours, and access to the Mtkvari River canyon. Enjoy traditional Georgian feasts, local wines, and star-filled nights in this magical historical setting.",
+      "ka": "განიცადეთ საქართველოს ლეგენდარული გამოქვაბულის მონასტრის სასწაული ახლოდან. ჩვენი კურორტი გთავაზობთ შთამბეჭდავ ხედებს მე-12 საუკუნის კლდეში ამოკვეთილ კომპლექსზე, გიდური ტურებს და წვდომას მტკვრის კანიონზე. დატკბით ტრადიციული ქართული სუფრით, ადგილობრივი ღვინოებით და ვარსკვლავებით სავსე ღამით ამ ჯადოსნურ ისტორიულ გარემოში."
+    },
+    "images": [
+      "https://cf.bstatic.com/xdata/images/hotel/max1024x768/504889415.jpg?k=935eeb1225217813560b49f07e7a738613ab1174939e529d4e8b37dc11eb00f7&o=&hp=1",
+      "https://vardzia-resort.megotel.ru/images/hotels/131218/1.jpg",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsPqgf4XEBI9_3XeHNBgFBT4XfU916Nb8JAg&s",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoBz6QuTd_3tTMvT8eAr8SAG1zcCwE93KUJw&s"
+    ],
+    "amenities": ["WiFi", "Restaurant", "Historic Tours", "Wine Cellar", "Terrace", "Canyon Views"],
+    "rooms": [
+      { "type": { "en": "Canyon View Room", "ka": "კანიონის ხედის ნომერი" }, "price": 135 },
+      { "type": { "en": "Cave-Inspired Suite", "ka": "გამოქვაბულის სტილის ლუქსი" }, "price": 230 },
+      { "type": { "en": "Monastery Vista Villa", "ka": "მონასტრის ხედის ვილა" }, "price": 400 }
+    ]
+  },
+  {
+    "id": 11,
+    "name": {
+      "en": "Borjomi UnderWood",
+      "ka": "ბორჯომი ანდერვუდი"
+    },
+    "location": {
+      "en": "Borjomi, Georgia",
+      "ka": "ბორჯომი, საქართველო"
+    },
+    "price": 115,
+    "rating": 4.6,
+    "reviews": 640,
+    "description": {
+      "en": "Discover Georgia's stargazing paradise in this historic spa resort. Our hotel near the famous Abastumani Astrophysical Observatory offers crystal-clear night skies, therapeutic mineral springs, and serene pine forests. Perfect for astronomy enthusiasts and those seeking healing mineral water treatments in a peaceful mountain setting.",
+      "ka": "აღმოაჩინეთ საქართველოს ვარსკვლავთვალიერების სამოთხე ამ ისტორიულ საკურორტო ქალაქში. ჩვენი სასტუმრო ცნობილი აბასთუმნის ასტროფიზიკური ობსერვატორიის მახლობლად გთავაზობთ კრისტალურად გამჭვირვალე ღამის ცას, თერაპიულ მინერალურ წყაროებს და მშვიდ ფიჭვის ტყეებს. იდეალურია ასტრონომიის მოყვარულებისთვის და მათთვის, ვინც ეძებს სამკურნალო მინერალური წყლების პროცედურებს მშვიდ მთიან გარემოში."
+    },
+    "images": [
+      "https://cf.bstatic.com/xdata/images/hotel/max1024x768/218184062.jpg?k=6b981e14b7cbf102728bec6f769c89f620a36887093ba8b4fb8b8a3f31d325eb&o=",
+      "https://cf.bstatic.com/xdata/images/hotel/max1024x768/520123715.jpg?k=230efde97e679cb5b984d311830f16049676051631d35336df00491c56dca985&o=",
+      "https://cf.bstatic.com/xdata/images/hotel/max1024x768/328502623.jpg?k=28f5c6399384cb307b08fa89ebd1b997ebe4417ecfe8de18170496295c789443&o=",
+      "https://cf.bstatic.com/xdata/images/hotel/max1024x768/201502805.jpg?k=f191a3413b9f1aaaaffec51ae4c9d4dea8c6b995e6a207806b71efb53ed7dd80&o="
+    ],
+    "amenities": ["WiFi", "Observatory Access", "Spa", "Mineral Baths", "Restaurant", "Astronomy Tours"],
+    "rooms": [
+      { "type": { "en": "Star View Room", "ka": "ვარსკვლავების ხედის ნომერი" }, "price": 115 },
+      { "type": { "en": "Spa Suite", "ka": "სპა ლუქსი" }, "price": 195 },
+      { "type": { "en": "Observatory Villa", "ka": "ობსერვატორიის ვილა" }, "price": 340 }
+    ]
+  },
+  {
+    "id": 12,
+    "name": {
+      "en": "Margvelidzes’ Family Cellar",
+      "ka": "მარგველიძეების საოჯახო მარანი"
+    },
+    "location": {
+      "en": "Ambrolauri, Georgia",
+      "ka": "ამბროლაური, საქართველო"
+    },
+    "price": 105,
+    "rating": 4.5,
+    "reviews": 520,
+    "description": {
+      "en": "Welcome to the heart of Racha-Lechkhumi, famous for producing Georgia's finest semi-sweet Khvanchkara wine. Our boutique hotel combines wine tourism with nature exploration. Visit local wineries, explore the stunning Shaori Lake, and experience authentic Rachuli hospitality. Surrounded by lush forests and vineyards in this hidden gem of Georgia.",
+      "ka": "კეთილი იყოთ მოსული რაჭა-ლეჩხუმის გულში, რომელიც ცნობილია საქართველოს საუკეთესო ნახევრად ტკბილი ხვანჭკარა ღვინის წარმოებით. ჩვენი ბუტიკ სასტუმრო აერთიანებს ღვინის ტურიზმს ბუნების შემეცნებასთან. მოინახულეთ ადგილობრივი მეღვინეობები, შეისწავლეთ შაორის ტბის შთამბეჭდავი სილამაზე და განიცადეთ ავთენტური რაჭული სტუმართმოყვარეობა. გარშემორტყმული ალმა-ალა ტყეებითა და ვენახებით საქართველოს ამ ფარულ სამკაულში."
+    },
+    "images": [
+      "https://agrogate.ge/images/detailed/9/Screen_Shot_2021-08-04_at_12.53.10_PM.png",
+      "https://agrogate.ge/images/detailed/9/Screen_Shot_2021-08-04_at_12.52.41_PM.png",
+      "https://agrogate.ge/images/detailed/9/Screen_Shot_2021-08-04_at_12.52.52_PM.png",
+      "https://agrogate.ge/images/detailed/9/Screen_Shot_2021-08-04_at_12.53.17_PM.png"
+    ],
+    "amenities": ["WiFi", "Wine Cellar", "Restaurant", "Lake Access", "Vineyard Tours", "Nature Trails"],
+    "rooms": [
+      { "type": { "en": "Forest Room", "ka": "ტყის ნომერი" }, "price": 105 },
+      { "type": { "en": "Khvanchkara Suite", "ka": "ხვანჭკარას ლუქსი" }, "price": 180 },
+      { "type": { "en": "Racha Villa", "ka": "რაჭული ვილა" }, "price": 310 }
+    ]
+  }
+]
